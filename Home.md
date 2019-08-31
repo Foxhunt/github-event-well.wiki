@@ -1,5 +1,5 @@
 # GitHub Event Well
 
-## [[Idee]]
-## [[Darstellung]]
-## [[Komponenten]]
+## Idee
+## Darstellung
+## Komponenten
