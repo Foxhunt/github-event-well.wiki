@@ -6,10 +6,10 @@ Every day millions of Developers interact with GitHub to collaborate on open sou
 These Interactions create Events that can be accessed via the **[GitHub REST API](https://developer.github.com/v3/)** or **[GraphQL API](https://developer.github.com/v4/)**.
 
 Traditionally these Events are presented to the User in a linear fashion.
-Think of Timelines or Newsfeeds that list Events, there Initiators and there Origin in chronological order.
+Think of Timelines or News feeds or just Event lists, with Initiators and Origins in chronological order.
 Endless Lists of Information.
 
-In this Application we stick to chronological order but ditch the concept of linearity, in favor of a different User Experience.
+In this Application we stick to chronological order but ditch the concept of linearity, in favor of a more physical interaction.
 
 ## Presentation
 The User is presented with a two dimensional physic space that is being inhabited by Events.
