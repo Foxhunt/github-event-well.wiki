@@ -12,16 +12,19 @@ Endless Lists of Information.
 In this Application we stick to chronological order but ditch the concept of linearity, in favor of a more physical interaction.
 
 ## Presentation
-The User is presented with a two dimensional physic space that is being inhabited by Events.
-The Events origin from the bottom of the Screen and travel atop until they reach the top. From there the Event-Icons will start to fall and leave the Screen again. While on Screen the User can catch a single Event and inspect it.
+The User is presented with a two dimensional space where Events bubble to the top and fall back down.
+The Events origin from the bottom of the Screen and ascend until they reach the top.
+From there the Event will start to descend until it leaves the Screen.
+While on Screen the User can catch a single Event and inspect it.
 
-When caught the Event will be pinned to its current position and a description Card will appear. The Card can be expanded and collapsed via a toggle button on its right side.
+When caught the Event will be pinned to its current position and a description Card will appear.
+The Card can be expanded and collapsed via a toggle button on its right side.
 
-In its collapsed state the card only shows the avatar picture of the user who triggered the event and the name of the repository that emitted the event. When expanded the Card also shows the users name, the time the event got triggered and the Event-type.
-* more Icons
-* less text
-* physical appearance
-* haptic
-* momentum
+Collapsed the card shows an avatar picture and the name of the repository that emitted the event.
+When expanded the Card also shows the users name, the time the event got triggered and the Event-type.
 
 ## Components
+
+### Event
+
+### Description Card
