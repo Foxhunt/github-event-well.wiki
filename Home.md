@@ -41,9 +41,3 @@ When an event has changed the code of the repository it could show the number of
 This would require more exploration in the space of user preferences.
 
 Events can collide with each other on there way up or down, this gives them the appearance of real physical object.
-
-## Components
-
-### Event
-
-### Description Card
