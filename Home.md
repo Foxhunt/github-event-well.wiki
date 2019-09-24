@@ -3,18 +3,29 @@ GitHub Events in physical space.
 
 ## Idea
 Every day millions of Developers interact with GitHub to collaborate on open source software.
-These Interactions create Events that can be accessed via the **[GitHub REST API](https://developer.github.com/v3/)** or **[GraphQL API](https://developer.github.com/v4/)**.
+In this Process a Developer might get lost in his own Project.
+While this is good for focusing on the task at hand, it may also result in a lasting tunneled vision.
+To regain a broader field of view I thought of this Application.
+It visualizes Events that occur during Interaction with the System GitHub provides.
+
+## Concept
+Interactions create Events that can be accessed via the **[GitHub REST API](https://developer.github.com/v3/)** or **[GraphQL API](https://developer.github.com/v4/)**.
 
 Traditionally these Events are presented to the User in a linear fashion.
-Think of Timelines or News feeds or just Event lists, with Initiators and Origins in chronological order.
+Think of Timelines or News feeds or lists full of Events, with Initiators and Origins in chronological order.
 Endless Lists of Information.
 
-In this Application we stick to chronological order but ditch the concept of linearity, in favor of a more physical interaction.
+In this Application we stick to chronological order but ditch the concept of linearity, in favor of a more physical interaction with the Events.
 
 ## Presentation
-The User is presented with a two dimensional space where Events bubble to the top and fall back down.
+The User is presented with a two dimensional space where Events move from bottom to top and vice versa.
 The Events origin from the bottom of the Screen and ascend until they reach the top.
 From there the Event will start to descend until it leaves the Screen.
+
+An Event is represented by its [Octicon](https://octicons.github.com/). 
+For example a [Push-Event](https://developer.github.com/v3/activity/events/types/#pushevent) is shown as a [.octicon-repo-push](https://octicons.github.com/icon/repo-push/).
+A [Comment-Event](https://developer.github.com/v3/activity/events/types/#commitcommentevent) will spawn a [.octicon-comment](https://octicons.github.com/icon/comment/).
+
 Every Event has a unique color determined by there ID, Actor and Type.
 While on Screen the User can catch a single Event and inspect it.
 
