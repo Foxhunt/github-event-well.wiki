@@ -24,7 +24,7 @@ Endless Lists of Information.
 In this Application we stick to chronological order but ditch the concept of linearity, in favor of a more physical interaction with the Events.
 
 ### Event Well
-![eventWell](https://i.imgur.com/BaK8D3.png)
+![eventWell](https://i.imgur.com/BaK8D3o.png)
 
 ## Presentation
 The User is presented with a two dimensional space where Events move from bottom to top and vice versa.
