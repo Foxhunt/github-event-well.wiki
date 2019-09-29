@@ -15,7 +15,16 @@ Traditionally these Events are presented to the User in a linear fashion.
 Think of Timelines or News feeds or lists full of Events, with Initiators and Origins in chronological order.
 Endless Lists of Information.
 
+### Timeline
+![timeline](https://i.imgur.com/XZfOmiv.png)
+
+### Commit History
+![commitHistory](https://i.imgur.com/6Cbyhnk.png)
+
 In this Application we stick to chronological order but ditch the concept of linearity, in favor of a more physical interaction with the Events.
+
+### Event Well
+![eventWell](https://i.imgur.com/BaK8D3o.png)
 
 ## Presentation
 The User is presented with a two dimensional space where Events move from bottom to top and vice versa.
