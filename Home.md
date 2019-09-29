@@ -18,9 +18,11 @@ Endless Lists of Information.
 ### Timeline
 ![timeline](https://i.imgur.com/XZfOmiv.png)
 
+<div style="page-break-before: always !important;"/>
 ### Commit History
 ![commitHistory](https://i.imgur.com/6Cbyhnk.png)
 
+<div style="page-break-before: always !important;"/>
 In this Application we stick to chronological order but ditch the concept of linearity, in favor of a more physical interaction with the Events.
 
 ### Event Well
@@ -38,6 +40,7 @@ A [Comment-Event](https://developer.github.com/v3/activity/events/types/#commitc
 Every Event has a unique color determined by there ID, Actor and Type.
 While on Screen the User can catch a single Event and inspect it.
 
+<div style="page-break-before: always !important;"/>
 ## Behavior
 When caught the event will not just stop, its momentum will bounce it back and fourth until it comes to a rest.
 To inform the User about the Event he just caught a description Card will appear.
