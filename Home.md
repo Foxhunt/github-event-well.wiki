@@ -4,9 +4,9 @@ GitHub Events in physical space.
 ## Idea
 Every day millions of Developers interact with GitHub to collaborate on open source software.
 In this Process a Developer might get lost in his own Project.
-While this is good for focusing on the task at hand, it may also result in a lasting tunneled vision.
+While this is good for focusing on the task at hand, it may also result in a tunneled vision.
 To regain a broader field of view I thought of this Application.
-It visualizes Events that occur during Interaction with the System GitHub provides.
+It visualizes Events that occur during Interaction with the Systems GitHub provides.
 
 ## Concept
 Interactions create Events that can be accessed via the **[GitHub REST API](https://developer.github.com/v3/)** or **[GraphQL API](https://developer.github.com/v4/)**.
