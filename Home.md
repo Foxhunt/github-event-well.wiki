@@ -30,6 +30,8 @@ In this Application we stick to chronological order but ditch the concept of lin
 ### Event Well
 ![eventWell](https://i.imgur.com/BaK8D3o.png)
 
+<div style="page-break-before: always !important;"/>
+
 ## Presentation
 The User is presented with a two dimensional space where Events move from bottom to top and vice versa.
 The Events origin from the bottom of the Screen and ascend until they reach the top.
@@ -43,8 +45,6 @@ A [Comment-Event](https://developer.github.com/v3/activity/events/types/#commitc
 
 Every Event has a unique color determined by there ID, Actor and Type.
 While on Screen the User can catch a single Event and inspect it.
-
-<div style="page-break-before: always !important;"/>
 
 ## [Behavior](https://gfycat.com/fluffyhandmadeantelope)
 A caught Event is pinned on spot with a spring, its momentum will bounce it back and fourth until it comes to a rest.
