@@ -39,13 +39,18 @@ An Event is represented by its [Octicon](https://octicons.github.com/).
 For example a [Push-Event](https://developer.github.com/v3/activity/events/types/#pushevent) is shown as a [.octicon-repo-push](https://octicons.github.com/icon/repo-push/).
 A [Comment-Event](https://developer.github.com/v3/activity/events/types/#commitcommentevent) will spawn a [.octicon-comment](https://octicons.github.com/icon/comment/).
 
+![Icons](https://i.imgur.com/2K0K0Ef.png)
+
 Every Event has a unique color determined by there ID, Actor and Type.
 While on Screen the User can catch a single Event and inspect it.
 
 <div style="page-break-before: always !important;"/>
 
-## Behavior
-When caught the event will not just stop, its momentum will bounce it back and fourth until it comes to a rest.
+## [Behavior](https://gfycat.com/fluffyhandmadeantelope)
+A caught Event is pinned on spot with a spring, its momentum will bounce it back and fourth until it comes to a rest.
+By using a spring instead of a pin the Event is still able to move in any direction when it collides with another Event.
+But will swiftly snap back to place.
+
 To inform the User about the Event he just caught a description Card will appear.
 
 Collapsed the card shows an avatar picture and the name of the repository that emitted the event.
