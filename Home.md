@@ -15,19 +15,28 @@ Traditionally these Events are presented to the User in a linear fashion.
 Think of Timelines or News feeds or lists full of Events, with Initiators and Origins in chronological order.
 Endless Lists of Information.
 
-### Timeline
+In this Application we stick to chronological order but ditch the concept of linearity, in favor of a more physical interaction with the Events.
+
+### Classic Timeline
 ![timeline](https://i.imgur.com/XZfOmiv.png)
 
 <div style="page-break-before: always !important;"/>
 
-### Commit History
+### Classic Commit History
 ![commitHistory](https://i.imgur.com/6Cbyhnk.png)
 
 <div style="page-break-before: always !important;"/>
 
-In this Application we stick to chronological order but ditch the concept of linearity, in favor of a more physical interaction with the Events.
+### Work in Progress
+These are early concepts of how the Application should visualize Events.
+Events spawn and move up the Screen.
+![EventsMovingUp](https://i.imgur.com/p6zCzym.png)
+
+New Events keep spawning and old Events fall back of Screen.
+![EventsMovingdown](https://i.imgur.com/SfUqYtW.png)
 
 ### Event Well
+Final design as of September 2019.
 ![eventWell](https://i.imgur.com/BaK8D3o.png)
 
 ## Presentation
