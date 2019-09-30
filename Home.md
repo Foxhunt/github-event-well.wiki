@@ -46,7 +46,7 @@ While on Screen the User can catch a single Event and inspect it.
 
 <div style="page-break-before: always !important;"/>
 
-## [Behavior](https://gfycat.com/fluffyhandmadeantelope)
+## [Behavior](https://thumbs.gfycat.com/FluffyHandmadeAntelope-mobile.mp4)
 A caught Event is pinned on spot with a spring, its momentum will bounce it back and fourth until it comes to a rest.
 By using a spring instead of a pin the Event is still able to move in any direction when it collides with another Event.
 But will swiftly snap back to place.
