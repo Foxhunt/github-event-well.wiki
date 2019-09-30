@@ -37,6 +37,7 @@ New Events keep spawning and old Events fall back of Screen.
 
 ### Event Well
 Final design as of September 2019.
+
 ![eventWell](https://i.imgur.com/BaK8D3o.png)
 
 <div style="page-break-before: always !important;"/>
@@ -54,8 +55,6 @@ A [Comment-Event](https://developer.github.com/v3/activity/events/types/#commitc
 
 Every Event has a unique color determined by there ID, Actor and Type.
 While on Screen the User can catch a single Event and inspect it.
-
-<div style="page-break-before: always !important;"/>
 
 ## [Behavior](https://thumbs.gfycat.com/FluffyHandmadeAntelope-mobile.mp4)
 A caught Event is pinned on spot with a spring, its momentum will bounce it back and fourth until it comes to a rest.
